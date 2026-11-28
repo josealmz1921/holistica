@@ -4,7 +4,7 @@ Sitio de bienestar con catálogo de servicios, reservas por WhatsApp, blog y un 
 
 ## Tecnologías
 
-- Next.js 16.4.1, React 19 y TypeScript.
+- Next.js 16.4.6, React 19 y TypeScript.
 - Tailwind CSS 4 y CSS Modules; tipografías EB Garamond y Manrope.
 - Firebase Authentication, Firestore y Firebase Admin.
 - Cloudinary para imágenes y videos con subidas firmadas.
